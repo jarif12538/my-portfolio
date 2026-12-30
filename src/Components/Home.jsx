@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import './Home.css'
 import { FaGithub, FaLinkedin } from 'react-icons/fa6'
 import { FaBriefcase, FaCode, FaLanguage, FaDownload, FaTimes, FaFilePdf } from 'react-icons/fa'
-import profileImage from '../assets/jarif2.png'
+import HangingCard from './HangingCard'
 
 const stats = [
   { id: 1, icon: <FaBriefcase />, value: "11+", label: "PROJECTS COMPLETED" },
@@ -82,8 +82,8 @@ function Home() {
         </div>
       </div>
 
-      <div className="photo-panel">
-        <img src={profileImage} alt="Jarif" className="profile-pic" />
+      <div className="home-card-panel">
+        <HangingCard />
       </div>
 
       {showResumeModal && (
