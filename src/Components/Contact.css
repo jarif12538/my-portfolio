@@ -22,7 +22,7 @@
 }
 
 .contact p {
-  color: #9aa5b1;
+  color: #a6bfbd;
   margin-bottom: 2rem;
 }
 
@@ -34,8 +34,8 @@
   text-align: left;
   width: 100%;
   max-width: 500px;
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(248, 245, 245, 0.1);
+  background: linear-gradient(145deg, rgba(3, 47, 48, 0.76), rgba(3, 23, 22, 0.68));
+  border: 1px solid rgba(107, 163, 190, 0.17);
   border-radius: 16px;
   padding: 2rem;
   transition: transform 0.3s ease, border-color 0.3s ease;
@@ -43,7 +43,7 @@
 
 .contact-form:hover {
   transform: translateY(-6px);
-  border-color: rgba(242, 242, 243, 0.4);
+  border-color: rgba(12, 150, 156, 0.48);
 }
 
 .contact-form input,
@@ -53,8 +53,8 @@
 }
 
 .contact-form button {
-  background-color: #55585a;
-  color: #f1f2f5;
+  background: linear-gradient(115deg, #0a7075, #0c969c);
+  color: #f2f8f6;
   border: none;
   border-radius: 8px;
   padding: 0.9rem 1.5rem;
@@ -64,18 +64,18 @@
 }
 
 .contact-form button:hover {
-  background-color: #ebeff1;
-  color: #0a0e14;
+  background: #6ba3be;
+  color: #031716;
   transform: translateY(-4px);
 }
 
 .contact-form input,
 .contact-form textarea {
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(3, 23, 22, 0.62);
+  border: 1px solid rgba(107, 163, 190, 0.24);
   border-radius: 8px;
   padding: 0.9rem 1rem;
-  color: #e6edf3;
+  color: #e8f2f0;
   font-family: inherit;
   font-size: 1rem;
   resize: vertical;
@@ -85,12 +85,12 @@
 .contact-form input:focus,
 .contact-form textarea:focus {
   outline: none;
-  border-color: #cdcecf;
+  border-color: #0c969c;
 }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #6b7785;
+  color: #819e9c;
 }
 
 .form-status {
@@ -124,16 +124,16 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(235, 231, 231, 0.15);
-  color: #e6edf3;
+  background-color: rgba(3, 47, 48, 0.52);
+  border: 1px solid rgba(107, 163, 190, 0.22);
+  color: #d4e4e1;
   font-size: 1.4rem;
   transition: background-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
 }
 
 .icon-link:hover {
-  background-color: #ebeff1;
-  color: #0a0e14;
+  background-color: #0c969c;
+  color: #031716;
   transform: translateY(-4px);
 }
 

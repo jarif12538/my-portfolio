@@ -1,25 +1,25 @@
 .project-card {
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(3, 47, 48, 0.76), rgba(3, 23, 22, 0.68));
+  border: 1px solid rgba(107, 163, 190, 0.17);
+  border-radius: 18px;
   padding: 1.75rem;
   transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .project-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(230, 233, 235, 0.4);
+  border-color: rgba(12, 150, 156, 0.55);
 }
 
 .project-card h1 {
   font-size: 1.4rem;
   margin-bottom: 0.6rem;
-  color: #d7d7d8;
+  color: #e8f2f0;
 }
 
 .project-card p {
   font-size: 0.95rem;
-  color: #9aa5b1;
+  color: #a6bfbd;
   line-height: 1.5;
   margin-bottom: 1rem;
 }
@@ -35,8 +35,8 @@
 
 .tech-item {
   display: inline-block;
-  background-color: rgba(78, 168, 222, 0.12);
-  color: #cfd0d1;
+  background-color: rgba(12, 150, 156, 0.12);
+  color: #b9d1cf;
   border-radius: 20px;
   padding: 0.35rem 0.9rem;
   font-size: 0.85rem;
@@ -44,9 +44,9 @@
 
 .project-link {
   display: inline-block;
-  background-color: rgba(78, 168, 222, 0.12);
-  color: #f1f3f5;
-  border: 1px solid rgba(175, 180, 184, 0.3);
+  background-color: rgba(10, 112, 117, 0.24);
+  color: #e8f2f0;
+  border: 1px solid rgba(107, 163, 190, 0.26);
   border-radius: 8px;
   padding: 0.6rem 1.2rem;
   font-weight: 600;
@@ -56,7 +56,7 @@
 }
 
 .project-link:hover {
-  background-color: #e8ebec;
-  color: #0a0e14;
+  background-color: #0c969c;
+  color: #031716;
   transform: translateY(-2px);
 }

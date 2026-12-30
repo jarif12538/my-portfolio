@@ -14,35 +14,35 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #e6edf3;
+  color: #d4e4e1;
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
   padding: 0.6rem 1.2rem;
   border-radius: 8px;
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(3, 47, 48, 0.6);
+  border: 1px solid rgba(107, 163, 190, 0.2);
   transition: all 0.3s ease;
   margin-bottom: 2rem;
 }
 
 .back-link:hover {
-  color: #e9eff0;
-  background-color: #5a6b6b;
-  border-color: rgba(230, 233, 235, 0.4);
+  color: #031716;
+  background-color: #6ba3be;
+  border-color: #6ba3be;
   transform: translateX(-3px);
 }
 
 .project-detail-content {
   padding: 2.5rem;
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(145deg, rgba(3, 47, 48, 0.76), rgba(3, 23, 22, 0.68));
+  border: 1px solid rgba(107, 163, 190, 0.17);
   border-radius: 16px;
   backdrop-filter: blur(10px);
 }
 
 .project-detail-kicker {
-  color: #4ea8de;
+  color: #6ba3be;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   font-size: 0.8rem;
@@ -55,13 +55,13 @@
   margin: 0.5rem 0 1.2rem;
   font-size: clamp(2rem, 5vw, 3.2rem);
   line-height: 1.2;
-  background: linear-gradient(to right, #e9eff0, #9cc0be);
+  background: linear-gradient(to right, #e8f2f0, #6ba3be);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .project-detail-description {
-  color: #9aa5b1;
+  color: #a6bfbd;
   line-height: 1.7;
   font-size: 1.05rem;
   max-width: 750px;
@@ -76,21 +76,21 @@
 
 .tech-item {
   display: inline-block;
-  background-color: rgba(78, 168, 222, 0.12);
-  color: #cfd0d1;
+  background-color: rgba(12, 150, 156, 0.12);
+  color: #b9d1cf;
   border-radius: 20px;
   padding: 0.35rem 0.9rem;
   font-size: 0.85rem;
 }
 
 .project-detail-section {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(107, 163, 190, 0.17);
   margin-top: 2.5rem;
   padding-top: 2rem;
 }
 
 .project-detail-section h2 {
-  color: #f1f3f5;
+  color: #e8f2f0;
   font-size: 1.4rem;
   margin-bottom: 1.2rem;
 }
@@ -99,21 +99,21 @@
   display: grid;
   gap: 0.9rem;
   padding-left: 1.4rem;
-  color: #9aa5b1;
+  color: #a6bfbd;
   line-height: 1.65;
 }
 
 .project-detail-section li::marker {
-  color: #4ea8de;
+  color: #0c969c;
 }
 
 .source-link {
   display: inline-flex;
   align-items: center;
   margin-top: 2.5rem;
-  color: #f1f3f5;
-  background-color: rgba(78, 168, 222, 0.12);
-  border: 1px solid rgba(175, 180, 184, 0.3);
+  color: #e8f2f0;
+  background-color: rgba(10, 112, 117, 0.24);
+  border: 1px solid rgba(107, 163, 190, 0.26);
   border-radius: 8px;
   padding: 0.7rem 1.4rem;
   font-weight: 600;
@@ -123,8 +123,8 @@
 }
 
 .source-link:hover {
-  background-color: #e8ebec;
-  color: #0a0e14;
+  background-color: #0c969c;
+  color: #031716;
   transform: translateY(-2px);
 }
 

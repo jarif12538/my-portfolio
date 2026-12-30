@@ -4,8 +4,40 @@
   box-sizing: border-box;
 }
 
+:root {
+  color-scheme: dark;
+  --color-ink: #031716;
+  --color-deep-teal: #032f30;
+  --color-teal: #0a7075;
+  --color-aqua: #0c969c;
+  --color-mist: #6ba3be;
+  --color-slate: #274d60;
+  --color-text: #e8f2f0;
+  --color-muted: #a6bfbd;
+  --color-line: rgba(107, 163, 190, 0.2);
+  --color-surface: rgba(3, 47, 48, 0.56);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-ink);
+}
+
 body {
-  color: #e6edf3;
-  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--color-text);
+  font-family: Inter, 'Segoe UI', Arial, sans-serif;
   min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 82% 12%, rgba(12, 150, 156, 0.12), transparent 34rem),
+    var(--color-ink);
+}
+
+::selection {
+  color: var(--color-ink);
+  background: var(--color-mist);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-mist);
+  outline-offset: 4px;
 }

@@ -48,9 +48,13 @@ function HangingCard() {
     let cardHeight = card.current.offsetHeight || 440
     let anchor = getAnchor(width, height, cardHeight)
     const points = Array.from({ length: SEGMENTS + 1 }, (_, index) => {
-      const x = anchor.x
+      const progress = index / SEGMENTS
+      const sway = reducedMotion
+        ? 0
+        : Math.sin(progress * Math.PI / 2) * Math.min(42, width * 0.1)
+      const x = anchor.x + sway
       const y = anchor.y + index * SEGMENT_LENGTH
-      return { x, y, px: x, py: y }
+      return { x, y, px: x + sway * 0.1, py: y }
     })
     const center = {
       x: points[SEGMENTS].x,
@@ -133,10 +137,20 @@ function HangingCard() {
 
     const resizeObserver = new ResizeObserver(() => {
       if (!stage.current || !card.current) return
-      width = stage.current.clientWidth
-      height = stage.current.clientHeight
-      cardWidth = card.current.offsetWidth || CARD_WIDTH
-      cardHeight = card.current.offsetHeight || 440
+      const nextWidth = stage.current.clientWidth
+      const nextHeight = stage.current.clientHeight
+      const nextCardWidth = card.current.offsetWidth || CARD_WIDTH
+      const nextCardHeight = card.current.offsetHeight || 440
+      if (
+        nextWidth === width &&
+        nextHeight === height &&
+        nextCardWidth === cardWidth &&
+        nextCardHeight === cardHeight
+      ) return
+      width = nextWidth
+      height = nextHeight
+      cardWidth = nextCardWidth
+      cardHeight = nextCardHeight
       anchor = getAnchor(width, height, cardHeight)
       points.forEach((point, index) => {
         point.x = anchor.x
