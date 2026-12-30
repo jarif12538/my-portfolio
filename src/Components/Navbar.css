@@ -37,7 +37,7 @@
   font-weight: 800;
   letter-spacing: 0.08em;
   text-decoration: none;
-  background: linear-gradient(120deg, #6ba3be, #0c969c);
+  background: linear-gradient(120deg, #e3e6e7, #96bcbe);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   transition: transform 0.3s ease;
@@ -79,14 +79,14 @@
   left: 50%;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #0c969c, #6ba3be);
+  background: linear-gradient(90deg, #eef4f5, #d8dbdd);
   border-radius: 2px;
   transform: translateX(-50%);
   transition: width 0.3s ease;
 }
 
 .nav-links li a:hover {
-  color: #6ba3be;
+  color: #e7ecee;
 }
 
 .nav-links li a:hover::after,
@@ -95,7 +95,7 @@
 }
 
 .nav-links li a.active {
-  color: #6ba3be;
+  color: #dcdfe0;
   font-weight: 600;
 }
 

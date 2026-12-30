@@ -64,7 +64,7 @@
   display: block;
   font-size: 2.2rem;
   font-weight: 600;
-  background: linear-gradient(110deg, #0c969c 0%, #6ba3be 100%);
+  background: linear-gradient(110deg, #e3f6f7 0%, #91bcd1 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-top: 0.4rem;
@@ -115,7 +115,7 @@
   display: inline-block;
   padding: 0.85rem 1.8rem;
   border-radius: 12px;
-  border: 1px solid rgba(107, 163, 190, 0.28);
+  border: 1px solid rgba(218, 220, 221, 0.28);
   background-color: rgba(3, 47, 48, 0.36);
   backdrop-filter: blur(10px);
   color: #e8f2f0;
@@ -128,7 +128,7 @@
 
 .btn-outline:hover {
   background-color: rgba(12, 150, 156, 0.14);
-  border-color: rgba(107, 163, 190, 0.5);
+  border-color: rgba(214, 216, 218, 0.5);
   transform: translateY(-3px);
 }
 
@@ -187,13 +187,13 @@
 .stat-card:hover {
   transform: translateY(-4px);
   background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(12, 150, 156, 0.5);
+  border-color: rgba(239, 248, 248, 0.5);
 }
 
 .stat-icon {
   display: inline-flex;
   align-items: center;
-  color: #6ba3be;
+  color: #f0f2f3;
   font-size: 1.4rem;
   margin-bottom: 0.5rem;
 }
