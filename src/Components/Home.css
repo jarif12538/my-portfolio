@@ -146,14 +146,14 @@
   height: 44px;
   border-radius: 50%;
   background: rgba(3, 47, 48, 0.48);
-  border: 1px solid rgba(107, 163, 190, 0.22);
+  border: 1px solid rgba(246, 250, 252, 0.22);
   color: #b7cecb;
   font-size: 1.25rem;
   transition: all 0.3s ease;
 }
 
 .social-row a:hover {
-  background: #0c969c;
+  background: #e1e5e6;
   color: #031716;
   border-color: #6ba3be;
   transform: translateY(-4px) scale(1.05);
