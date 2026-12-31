@@ -61,7 +61,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  width: min(300px, calc(100% - 24px));
+  width: min(300px, 70vw, calc(100% - 48px));
   aspect-ratio: 15 / 22;
   transform-origin: top center;
   cursor: grab;

@@ -22,8 +22,8 @@ const ROPE_LENGTH = SEGMENTS * SEGMENT_LENGTH
 const CARD_WIDTH = 300
 
 const getAnchor = (width, height, cardHeight) => ({
-  x: width > 960 ? width * 0.76 : width / 2,
-  y: width > 960
+  x: width > 1100 ? width * 0.76 : width / 2,
+  y: width > 1100
     ? -30
     : Math.max(-30, height - cardHeight - ROPE_LENGTH - 80),
 })
@@ -49,9 +49,12 @@ function HangingCard() {
     let anchor = getAnchor(width, height, cardHeight)
     const points = Array.from({ length: SEGMENTS + 1 }, (_, index) => {
       const progress = index / SEGMENTS
+      const swingAmplitude = width <= 600
+        ? Math.min(20, width * 0.05)
+        : Math.min(42, width * 0.1)
       const sway = reducedMotion
         ? 0
-        : Math.sin(progress * Math.PI / 2) * Math.min(42, width * 0.1)
+        : Math.sin(progress * Math.PI / 2) * swingAmplitude
       const x = anchor.x + sway
       const y = anchor.y + index * SEGMENT_LENGTH
       return { x, y, px: x + sway * 0.1, py: y }

@@ -1,4 +1,6 @@
 .skills {
+  width: 100%;
+  min-width: 0;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -30,7 +32,7 @@
 
 .skills-card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1.25rem;
   text-align: left;
 }
@@ -53,11 +55,14 @@
   align-items: center;
   gap: 1rem;
   margin-bottom: 1.25rem;
+  min-width: 0;
 }
 
 .skill-card h3 {
+  min-width: 0;
   color: #e8f2f0;
   font-size: 1.1rem;
+  overflow-wrap: anywhere;
 }
 
 .category-emoji {

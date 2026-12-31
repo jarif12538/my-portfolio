@@ -99,6 +99,7 @@ function Home() {
                   href={resumeUrl}
                   download="Hasan_Jarif_Resume.pdf"
                   className="modal-download-btn"
+                  aria-label="Download resume"
                   target="_blank"
                   rel="noreferrer"
                 >
