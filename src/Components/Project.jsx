@@ -30,6 +30,8 @@ function Projects() {
           <ScrollStackItem key={project.id} itemClassName="projects-stack-card">
             <ProjectCard
               id={project.id}
+              image={project.image}
+              imageAlt={project.imageAlt}
               title={project.title}
               description={project.description}
               tech={project.tech}

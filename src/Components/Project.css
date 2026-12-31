@@ -45,13 +45,46 @@
 .projects-stack .project-card {
   display: flex;
   flex: 1;
-  flex-direction: column;
   min-height: 20rem;
-  padding: clamp(1.5rem, 4vw, 2.5rem);
+  padding: 0;
   border: 0;
   border-radius: 0;
   background: transparent;
   transition: none;
+}
+
+.project-card-preview {
+  position: relative;
+  flex: 0 0 40%;
+  min-width: 0;
+  min-height: 20rem;
+  overflow: hidden;
+  background: #071f20;
+}
+
+.project-card-preview::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 70%, rgba(3, 23, 22, 0.48));
+  content: '';
+  pointer-events: none;
+}
+
+.project-card-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 20rem;
+  object-fit: cover;
+}
+
+.project-card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
 }
 
 .projects-stack .project-card:hover {
@@ -115,5 +148,30 @@
   .projects-stack .projects-stack-card,
   .projects-stack .project-card {
     min-height: 19rem;
+  }
+
+  .projects-stack .project-card {
+    flex-direction: column;
+  }
+
+  .project-card-preview {
+    flex: 0 0 auto;
+    width: 100%;
+    min-height: 0;
+    height: clamp(10rem, 42vw, 14rem);
+  }
+
+  .project-card-preview img {
+    min-height: 0;
+    height: 100%;
+  }
+
+  .project-card-preview::after {
+    background: linear-gradient(180deg, transparent 65%, rgba(3, 23, 22, 0.35));
+  }
+
+  .project-card-copy {
+    min-height: 17rem;
+    padding: 1.25rem;
   }
 }

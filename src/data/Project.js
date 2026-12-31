@@ -1,6 +1,13 @@
+import wazuhPreview from '../assets/projects/wazuh-lab.svg'
+import logAnalyzerPreview from '../assets/projects/log-analyzer.svg'
+import campusNetworkPreview from '../assets/projects/campus-network.svg'
+import expenseTrackerPreview from '../assets/projects/expense-tracker.svg'
+
 const project = [
   {
     id: 1,
+    image: wazuhPreview,
+    imageAlt: "Temporary dashboard illustration for the Wazuh SIEM lab project",
     title: "Self-Hosted Wazuh SIEM Lab",
     description: "Deployed a self-hosted Wazuh SIEM to centralize log collection and monitor system/network activity in real time.",
     fullDescription: [
@@ -13,6 +20,8 @@ const project = [
   },
   {
     id: 2,
+    image: logAnalyzerPreview,
+    imageAlt: "Temporary terminal illustration for the SOC log analyzer project",
     title: "SOC Log Analyzer",
     description: "A Python-based security log analysis tool built to parse logs and surface suspicious activity for SOC-style investigation.",
     fullDescription: [
@@ -25,6 +34,8 @@ const project = [
   },
   {
     id: 3,
+    image: campusNetworkPreview,
+    imageAlt: "Temporary network topology illustration for the campus network project",
     title: "Campus Network Design & Implementation",
     description: "Designed and implemented a multi-campus enterprise network in Cisco Packet Tracer, with VLAN segmentation and secured access.",
     fullDescription: [
@@ -38,6 +49,8 @@ const project = [
   },
   {
     id: 4,
+    image: expenseTrackerPreview,
+    imageAlt: "Temporary finance dashboard illustration for the expense tracker project",
     title: "Personal Expense Tracker",
     description: "A personal finance tool to track and manage day-to-day expenses.",
     fullDescription: [

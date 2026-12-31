@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="61" y1="24" x2="836" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12383A"/>
+      <stop offset="1" stop-color="#031716"/>
+    </linearGradient>
+    <linearGradient id="card" x1="119" y1="168" x2="775" y2="447" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B3031"/>
+      <stop offset="1" stop-color="#082223"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" rx="28" fill="url(#bg)"/>
+  <circle cx="758" cy="144" r="210" fill="#0C969C" fill-opacity=".075"/>
+  <rect x="84" y="72" width="732" height="456" rx="22" fill="url(#card)" stroke="#6BA3BE" stroke-opacity=".32"/>
+  <text x="120" y="126" fill="#E8F2F0" font-family="Arial,sans-serif" font-size="22" font-weight="700">MONTHLY OVERVIEW</text>
+  <text x="120" y="154" fill="#91AEAC" font-family="Arial,sans-serif" font-size="15">Your spending at a glance</text>
+  <rect x="120" y="184" width="300" height="126" rx="16" fill="#0C969C" fill-opacity=".14" stroke="#6BA3BE" stroke-opacity=".18"/>
+  <text x="145" y="221" fill="#A6BFBD" font-family="Arial,sans-serif" font-size="15">TOTAL SPENDING</text>
+  <text x="145" y="274" fill="#E8F2F0" font-family="Arial,sans-serif" font-size="42" font-weight="700">$2,480</text>
+  <path d="m322 268 17-17 13 8 24-31" stroke="#63D7C2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="440" y="184" width="334" height="126" rx="16" fill="#0A282A" stroke="#6BA3BE" stroke-opacity=".18"/>
+  <text x="466" y="221" fill="#A6BFBD" font-family="Arial,sans-serif" font-size="15">BUDGET USED</text>
+  <text x="466" y="274" fill="#E8F2F0" font-family="Arial,sans-serif" font-size="42" font-weight="700">68%</text>
+  <rect x="581" y="246" width="160" height="14" rx="7" fill="#173D3E"/>
+  <rect x="581" y="246" width="109" height="14" rx="7" fill="#0C969C"/>
+  <text x="581" y="286" fill="#91AEAC" font-family="Arial,sans-serif" font-size="13">$3,650 monthly limit</text>
+  <rect x="120" y="334" width="654" height="158" rx="16" fill="#071F20" stroke="#6BA3BE" stroke-opacity=".16"/>
+  <text x="146" y="369" fill="#C0D5D2" font-family="Arial,sans-serif" font-size="15">SPENDING BY CATEGORY</text>
+  <path d="M160 456h568" stroke="#6BA3BE" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="186" y="413" width="38" height="43" rx="8" fill="#0C969C" fill-opacity=".55"/>
+  <rect x="267" y="390" width="38" height="66" rx="8" fill="#37B9AD" fill-opacity=".72"/>
+  <rect x="348" y="424" width="38" height="32" rx="8" fill="#6BA3BE" fill-opacity=".6"/>
+  <rect x="429" y="380" width="38" height="76" rx="8" fill="#0C969C"/>
+  <rect x="510" y="404" width="38" height="52" rx="8" fill="#37B9AD" fill-opacity=".7"/>
+  <rect x="591" y="394" width="38" height="62" rx="8" fill="#6BA3BE" fill-opacity=".65"/>
+  <rect x="672" y="430" width="38" height="26" rx="8" fill="#0C969C" fill-opacity=".52"/>
+  <text x="186" y="480" fill="#91AEAC" font-family="Arial,sans-serif" font-size="12">Food</text>
+  <text x="347" y="480" fill="#91AEAC" font-family="Arial,sans-serif" font-size="12">Travel</text>
+  <text x="508" y="480" fill="#91AEAC" font-family="Arial,sans-serif" font-size="12">Bills</text>
+  <text x="670" y="480" fill="#91AEAC" font-family="Arial,sans-serif" font-size="12">Other</text>
+</svg>
