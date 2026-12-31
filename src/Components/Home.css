@@ -38,6 +38,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 1.35rem;
   min-width: 0;
   width: 100%;
   max-width: 650px;
@@ -77,15 +78,9 @@
   line-height: 1.7;
   color: #c0d2cf;
   margin-bottom: 0.8rem;
-  max-width: 580px;
+  max-width: 520px;
 }
 
-.home-tagline {
-  font-size: 0.95rem;
-  color: #91aeac;
-  line-height: 1.6;
-  margin-bottom: 2rem;
-}
 
 .home-buttons {
   display: flex;
@@ -164,10 +159,11 @@
 
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
   width: 100%;
-  max-width: 580px;
+  max-width: 620px;
+  margin-top: 0.35rem;
 }
 
 .skills h2,
@@ -244,8 +240,7 @@
     max-width: 100%;
   }
 
-  .home-desc,
-  .home-tagline {
+  .home-desc {
     text-align: center;
   }
 
@@ -255,6 +250,7 @@
   }
 
   .stats-grid {
+   grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 100%;
   }
 

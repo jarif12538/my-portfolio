@@ -3,6 +3,7 @@ import './Home.css'
 import { FaGithub, FaLinkedin } from 'react-icons/fa6'
 import { FaBriefcase, FaCode, FaLanguage, FaDownload, FaTimes, FaFilePdf } from 'react-icons/fa'
 import HangingCard from './HangingCard'
+import OrbitLogos from './OrbitLogos'
 
 const stats = [
   { id: 1, icon: <FaBriefcase />, value: "11+", label: "PROJECTS COMPLETED" },
@@ -38,17 +39,16 @@ function Home() {
         <span className="kicker">HELLO! • I AM</span>
 
         <h1>
-          Jarif <br />
-          <span className="subtitle">Cybersecurity | SOC | Network Security</span>
+          Hasan Jarif <br />
+          <span className="subtitle">Software Engineer | Full-Stack Developer | SOC Analyst</span>
         </h1>
 
         <p className="home-desc">
-          I focus on protecting digital assets, analyzing threats, and
-          monitoring security logs with practical security tools.
+          I build scalable web applications, engineer backend systems, and explore the security behind modern digital infrastructure.
         </p>
 
         <p className="home-tagline">
-          Backed by real projects: SIEM deployment, Log analysis, and Threat Intelligence.
+          From designing and developing full-stack applications to analyzing security threats, monitoring systems, and understanding network vulnerabilities, I enjoy solving real-world problems through technology.
         </p>
 
         <div className="home-buttons">
@@ -83,6 +83,7 @@ function Home() {
       </div>
 
       <div className="home-card-panel">
+        <OrbitLogos />
         <HangingCard />
       </div>
 

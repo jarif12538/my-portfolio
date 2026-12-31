@@ -1,0 +1,105 @@
+.orbit-logos {
+  --orbit-scale: 1;
+  position: absolute;
+  z-index: 0;
+  top: clamp(580px, calc(100vh - 330px), 760px);
+  left: 76%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.orbit-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--orbit-diameter);
+  height: var(--orbit-diameter);
+  transform: translate(-50%, -50%) scale(var(--orbit-scale));
+}
+
+.orbit-ring-line {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(206, 232, 232, 0.055);
+  border-radius: 50%;
+}
+
+.orbit-ring-motion {
+  position: absolute;
+  inset: 0;
+  animation: orbit-logos-spin var(--orbit-duration) linear infinite;
+}
+
+.orbit-ring--2 .orbit-ring-motion {
+  animation-direction: reverse;
+}
+
+.orbit-ring--3 .orbit-ring-motion {
+  animation-duration: calc(var(--orbit-duration) * 1.15);
+}
+
+.orbit-logo {
+  position: absolute;
+  display: grid;
+  width: 48px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(208, 229, 232, 0.2);
+  border-radius: 50%;
+  background: rgba(15, 25, 28, 0.94);
+  color: var(--orbit-color);
+  font-size: 1.25rem;
+  box-shadow: 0 0 18px rgba(107, 163, 190, 0.1), 0 7px 22px rgba(0, 0, 0, 0.22), inset 0 0 12px rgba(255, 255, 255, 0.035);
+  transform: translate(-50%, -50%);
+}
+
+.orbit-logo-upright {
+  display: grid;
+  place-items: center;
+  animation: orbit-logos-spin var(--orbit-duration) linear infinite reverse;
+}
+
+.orbit-ring--2 .orbit-logo-upright {
+  animation-direction: normal;
+}
+
+.orbit-ring--3 .orbit-logo-upright {
+  animation-duration: calc(var(--orbit-duration) * 1.15);
+}
+
+@keyframes orbit-logos-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1100px) {
+  .orbit-logos {
+    --orbit-scale: 0.74;
+    top: 600px;
+    left: 50%;
+  }
+
+  .orbit-ring--3 {
+    display: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .orbit-logos {
+    --orbit-scale: 0.62;
+  }
+
+  .orbit-logo {
+    width: 58px;
+    font-size: 1.45rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-ring-motion,
+  .orbit-logo-upright {
+    animation-play-state: paused;
+  }
+}
