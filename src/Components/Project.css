@@ -21,10 +21,68 @@
   margin-bottom: 2.5rem;
 }
 
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 1.5rem;
+.projects-stack {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.projects-stack .scroll-stack__inner {
+  padding-inline: 0;
+}
+
+.projects-stack .projects-stack-card {
+  display: flex;
+  min-height: 20rem;
+  height: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(107, 163, 190, 0.26);
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(5, 58, 60, 0.98), rgba(3, 23, 22, 0.98));
+  transform-origin: 50% 0;
+}
+
+.projects-stack .project-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 20rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  transition: none;
+}
+
+.projects-stack .project-card:hover {
+  transform: none;
+  border-color: transparent;
+}
+
+.projects-stack .project-card h1 {
+  max-width: 42rem;
+  font-size: clamp(1.4rem, 3.2vw, 2rem);
+  line-height: 1.25;
+}
+
+.projects-stack .project-card p {
+  max-width: 42rem;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.projects-stack .tech-list {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.projects-stack .scroll-stack-card__shade {
+  border: 1px solid rgba(107, 163, 190, 0.12);
+}
+
+.scroll-stack--window {
+  height: auto;
+  overflow: visible;
 }
 
 .project-details-list {
@@ -48,5 +106,14 @@
 @media (max-width: 768px) {
   .projects {
     padding: 7rem 1rem 3rem;
+  }
+
+  .projects-stack {
+    max-width: 100%;
+  }
+
+  .projects-stack .projects-stack-card,
+  .projects-stack .project-card {
+    min-height: 19rem;
   }
 }

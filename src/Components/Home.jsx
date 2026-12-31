@@ -83,7 +83,8 @@ function Home() {
       </div>
 
       <div className="home-card-panel">
-        <OrbitLogos />
+
+        {/* <OrbitLogos /> */}
         <HangingCard />
       </div>
 
