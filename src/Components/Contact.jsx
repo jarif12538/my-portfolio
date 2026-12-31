@@ -82,25 +82,6 @@ function Contact() {
           <FaEnvelope />
         </a>
 
-        <a
-          href="Whatsapp://send?phone=01537291547"
-          target="_blank"
-          rel="noreferrer"
-          className="icon-link"
-          aria-label="WhatsApp"
-        >
-          <FaWhatsapp />
-        </a>
-
-        <a
-          href="https://www.facebook.com/hasan.jarif.14"
-          target="_blank"
-          rel="noreferrer"
-          className="icon-link"
-          aria-label="Facebook"
-        >
-          <FaFacebook />
-        </a>
 
         <a
           href="https://github.com/jarif12538"
