@@ -2,33 +2,40 @@ import { useState } from 'react'
 import './Contact.css'
 import useOnScreen from '../Hooks/scroll_effect.js'
 import { FaGithub, FaLinkedin, FaEnvelope, FaWhatsapp, FaFacebook } from 'react-icons/fa'
-import { SiHackthebox, SiTryhackme } from 'react-icons/si'
 
 function Contact() {
   const [ref, isVisible] = useOnScreen()
   const [status, setStatus] = useState('idle')
+  const [errorMessage, setErrorMessage] = useState('')
 
   async function handleSubmit(e) {
     e.preventDefault()
     setStatus('sending')
+    setErrorMessage('')
 
-    const form = e.target
-    const data = new FormData(form)
+    const form = e.currentTarget
+    const data = Object.fromEntries(new FormData(form))
 
     try {
-      const response = await fetch('https://formspree.io/f/xyzabcde', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
-        body: data,
-        headers: { Accept: 'application/json' }
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
       })
+      const result = await response.json().catch(() => null)
 
-      if (response.ok) {
+      if (response.ok && result?.ok === true) {
         setStatus('success')
         form.reset()
       } else {
+        setErrorMessage(
+          result?.error ||
+            'The contact API did not respond. Run the site with Vercel CLI or check your deployment.',
+        )
         setStatus('error')
       }
     } catch {
+      setErrorMessage('Could not reach the contact service. Try again or email me directly.')
       setStatus('error')
     }
   }
@@ -46,12 +53,22 @@ function Contact() {
         <input type="text" name="name" placeholder="Your Name" required />
         <input type="email" name="email" placeholder="Your Email" required />
         <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <div className="contact-form-trap" aria-hidden="true">
+          <label htmlFor="contact-website">Leave this field empty</label>
+          <input
+            id="contact-website"
+            type="text"
+            name="website"
+            tabIndex="-1"
+            autoComplete="off"
+          />
+        </div>
         <button type="submit" className="btn" disabled={status === 'sending'}>
           {status === 'sending' ? 'Sending...' : 'Send Message'}
         </button>
 
-        {status === 'success' && <p className="form-status success">Message sent! I'll get back to you soon.</p>}
-        {status === 'error' && <p className="form-status error">Something went wrong. Try again or email me directly.</p>}
+        {status === 'success' && <p className="form-status success" role="status">Message sent! I'll get back to you soon.</p>}
+        {status === 'error' && <p className="form-status error" role="alert">{errorMessage}</p>}
       </form>
 
       <div className="social-icons">

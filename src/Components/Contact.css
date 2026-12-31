@@ -54,6 +54,14 @@
   box-sizing: border-box;
 }
 
+.contact-form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 .contact-form button {
   background: linear-gradient(115deg, #0a7075, #0c969c);
   color: #f2f8f6;

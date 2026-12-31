@@ -1,5 +1,17 @@
 # React + Vite
 
+## Contact form email setup
+
+The contact form posts to the Vercel serverless function in `api/contact.js`.
+For Vercel deployments, add `EMAIL_USER` and `EMAIL_PASS` to the project's
+Environment Variables. `EMAIL_USER` is the Gmail account that sends and receives
+the messages; `EMAIL_PASS` should be that account's Google App Password, not its
+regular password. Keep these values server-side and never add them to a `VITE_`
+variable or commit them.
+
+For local development, put the same values in an ignored `.env.local` file and
+run the app with the Vercel CLI (`vercel dev`) so `/api/contact` is available.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
