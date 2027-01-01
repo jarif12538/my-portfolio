@@ -53,15 +53,29 @@ function ProjectDetailPage() {
           </ul>
         </section>
 
-        {project.link && (
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="source-link"
-          >
-            View Source Code <FaExternalLinkAlt style={{ marginLeft: '0.4rem', fontSize: '0.85em' }} />
-          </a>
+        {(project.liveLink || project.link) && (
+          <div className="project-detail-actions">
+            {project.liveLink && (
+              <a
+                href={project.liveLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="source-link source-link--live"
+              >
+                Live Demo <FaExternalLinkAlt style={{ marginLeft: '0.4rem', fontSize: '0.85em' }} />
+              </a>
+            )}
+            {project.link && (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="source-link"
+              >
+                View Source Code <FaExternalLinkAlt style={{ marginLeft: '0.4rem', fontSize: '0.85em' }} />
+              </a>
+            )}
+          </div>
         )}
       </article>
     </div>

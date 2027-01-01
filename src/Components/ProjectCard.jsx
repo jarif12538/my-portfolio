@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
+import { FaExternalLinkAlt } from 'react-icons/fa'
 import './ProjectCard.css'
 
-function ProjectCard({ id, image, imageAlt, title, description, tech }) {
+function ProjectCard({ id, image, imageAlt, title, description, tech, liveLink }) {
   return (
     <div className="project-card">
       <div className="project-card-preview">
@@ -17,9 +18,21 @@ function ProjectCard({ id, image, imageAlt, title, description, tech }) {
             </span>
           ))}
         </div>
-        <Link to={`/project/${id}`} className="project-link">
-          View Project
-        </Link>
+        <div className="project-card-actions">
+          <Link to={`/project/${id}`} className="project-link">
+            View Project
+          </Link>
+          {liveLink && (
+            <a
+              href={liveLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link project-link--live"
+            >
+              Live Demo <FaExternalLinkAlt aria-hidden="true" />
+            </a>
+          )}
+        </div>
       </div>
     </div>
   )

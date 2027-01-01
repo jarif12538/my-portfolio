@@ -1,25 +1,111 @@
-import wazuhPreview from '../assets/projects/wazuh-lab.svg'
+import parcelFlowPreview from '../assets/projects/parcel-flow.png'
+import opsDeskPreview from '../assets/projects/ops-desk.png'
+import phishGuardPreview from '../assets/projects/phishgguard.png'
+import wazuhPreview from '../assets/projects/wazuh siem.png'
 import logAnalyzerPreview from '../assets/projects/log-analyzer.svg'
-import campusNetworkPreview from '../assets/projects/campus-network.svg'
-import expenseTrackerPreview from '../assets/projects/expense-tracker.svg'
+import campusNetworkPreview from '../assets/projects/campus.png'
 
 const project = [
+
+
+
   {
     id: 1,
-    image: wazuhPreview,
-    imageAlt: "Temporary dashboard illustration for the Wazuh SIEM lab project",
-    title: "Self-Hosted Wazuh SIEM Lab",
-    description: "Deployed a self-hosted Wazuh SIEM to centralize log collection and monitor system/network activity in real time.",
+    image: parcelFlowPreview,
+    imageAlt: "ParcelFlow courier and rider dispatch platform preview",
+    title: "ParcelFlow – Courier & Rider Dispatch Platform",
+    description: "A full-stack courier and rider dispatch platform designed to streamline parcel operations, automate rider assignments, manage delivery workflows, and provide structured delivery tracking.",
     fullDescription: [
-      "Deployed a Wazuh server and enrolled multiple agents to collect and centralize log data.",
-      "Analyzed logs to identify anomalies and understand system/network activity in near real time.",
-      "Configured file integrity monitoring, vulnerability detection, and active response rules to strengthen the lab's security posture."
+      "Designed and developed a full-stack courier management platform with a Next.js frontend and a RESTful backend built using Node.js, Express.js, and TypeScript.",
+      "Implemented role-based authentication and access control for customers, riders, and administrators using Better Auth.",
+      "Developed courier dispatch workflows that allow administrators to assign available riders to parcel deliveries.",
+      "Implemented parcel lifecycle management, rider assignment acceptance and rejection, delivery status updates, and OTP-based delivery verification.",
+      "Designed a relational database architecture for managing users, rider profiles, addresses, parcels, assignments, delivery events, notifications, and audit logs.",
+      "Integrated Zod for backend request validation and TiDB Cloud for database management."
     ],
-    tech: ["Wazuh", "SIEM", "Linux"],
+    tech: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "Better Auth",
+      "MySQL",
+      "TiDB Cloud",
+      "Zod",
+      "Tailwind CSS"
+    ],
+    link: "https://github.com/jarif12538/Parcel_frontend",
+    liveLink: "https://parcel-frontend-gilt.vercel.app/"
+  },
+
+  {
+    id: 2,
+    image: opsDeskPreview,
+    imageAlt: "Ops-Desk team operations management dashboard preview",
+    title: "Ops-Desk – Team Operations Management System",
+    description: "A full-stack team operations management platform designed to centralize organizational workflows, streamline task delegation, manage departments and teams, and improve collaboration through role-based dashboards.",
+    fullDescription: [
+      "Designed and developed a full-stack operations management platform with dedicated dashboards for administrators, team leaders, and members to manage organizational workflows.",
+      "Engineered RESTful APIs for member, department, and group management, including team leader assignment, group membership synchronization, and role-based data access.",
+      "Built a task management workflow supporting task delegation, priority levels, due dates, status tracking, and role-based permissions.",
+      "Implemented department-targeted announcements with pinned notices to facilitate structured organizational communication.",
+      "Developed a session heartbeat mechanism to track user presence and maintain visibility into team activity.",
+      "Designed role-specific workflows to coordinate team responsibilities, monitor task progress, and simplify administrative operations."
+    ],
+    tech: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "OAuth",
+      "MongoDB",
+      "Tailwind CSS"
+    ],
+    link: "https://github.com/jarif12538/Ops-Desk",
+    liveLink: "http://ops-desk-im2b.vercel.app"
+  },
+  {
+    id: 3,
+    image: phishGuardPreview,
+    imageAlt: "PhishGuard AI-assisted phishing investigation dashboard preview",
+    title: "PhishGuard – AI-Assisted Phishing Investigation Tool",
+    description: "A Python-based phishing investigation platform designed to help security analysts analyze suspicious emails, identify malicious indicators, enrich threat intelligence, and generate structured investigation reports using rule-based detection and AI-assisted analysis.",
+    fullDescription: [
+      "Developed a phishing email analysis platform using Python and FastAPI to extract and investigate email headers, URLs, sender information, and authentication results.",
+      "Implemented a rule-based threat assessment engine combined with AI-assisted analysis to identify suspicious email characteristics and generate explainable security findings.",
+      "Integrated Indicator of Compromise (IOC) extraction and threat intelligence enrichment to provide additional context for suspicious URLs, domains, and other email artifacts.",
+      "Implemented Retrieval-Augmented Generation (RAG) to retrieve relevant cybersecurity knowledge and support contextual phishing investigations.",
+      "Designed a human-in-the-loop investigation workflow, allowing analysts to review findings, validate evidence, and make informed security decisions.",
+      "Implemented audit logging to maintain investigation records and support traceability and security reporting."
+    ],
+    tech: [
+      "React",
+      "Python",
+      "FastAPI",
+      "Ollama",
+      "ChromaDB",
+      "MongoDB"
+    ],
+    link: "https://github.com/jarif12538/PhishGuard"
+  },
+
+  {
+    id: 4,
+    image: wazuhPreview,
+    imageAlt: "Wazuh SIEM and security monitoring dashboard screenshot",
+    title: "SIEM & Security Monitoring",
+    description: "Protecting organization from cyberattacks using SIEM and security monitoring.",
+    fullDescription: [
+      "Centralized and analyzed Security logs form multiple endpoints using Wazuh SIEM for near real-time threat and event monitoring.",
+      "Investigate authentication,system,and network security events to identify anomalous activity and potential security threats.",
+      "Implemented File Integrity Monitoring,vulnerability detection,and automated active response to suspicious activity.",
+      "Mapped detected security events to MITRE ATT&CK techniques and perform alert analysis to access potential attack behavior."
+    ],
+    tech: ["Wazuh", "SIEM", "Linux", "FIM"],
     link: ""
   },
   {
-    id: 2,
+    id: 5,
     image: logAnalyzerPreview,
     imageAlt: "Temporary terminal illustration for the SOC log analyzer project",
     title: "SOC Log Analyzer",
@@ -32,10 +118,11 @@ const project = [
     tech: ["Python", "JavaScript", "Cybersecurity"],
     link: "https://github.com/jarif12538/soc-log-analizer.git"
   },
+
   {
-    id: 3,
+    id: 6,
     image: campusNetworkPreview,
-    imageAlt: "Temporary network topology illustration for the campus network project",
+    imageAlt: "Campus network design and topology screenshot",
     title: "Campus Network Design & Implementation",
     description: "Designed and implemented a multi-campus enterprise network in Cisco Packet Tracer, with VLAN segmentation and secured access.",
     fullDescription: [
@@ -47,19 +134,7 @@ const project = [
     tech: ["Cisco Packet Tracer", "Networking"],
     link: ""
   },
-  {
-    id: 4,
-    image: expenseTrackerPreview,
-    imageAlt: "Temporary finance dashboard illustration for the expense tracker project",
-    title: "Personal Expense Tracker",
-    description: "A personal finance tool to track and manage day-to-day expenses.",
-    fullDescription: [
-      "Built a personal expense tracker to record, categorize, and review daily spending.",
-      "Add more detail here about what it's built with and what problem it solves for you."
-    ],
-    tech: ["React", "Node.js", "Express.js", "MongoDB"],
-    link: ""
-  }
+
 ]
 
 export default project

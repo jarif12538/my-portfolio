@@ -7,6 +7,7 @@ import Project from './Components/Project'
 import Skill from './Components/Skill'
 import Contact from './Components/Contact'
 import ProjectDetailPage from './Components/ProjectDetailPage'
+import AllProjectsPage from './Components/AllProjectsPage'
 
 function MainPage() {
   return (
@@ -27,6 +28,7 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<MainPage />} />
+        <Route path="/projects" element={<AllProjectsPage />} />
         <Route path="/project/:id" element={<ProjectDetailPage />} />
       </Routes>
     </div>

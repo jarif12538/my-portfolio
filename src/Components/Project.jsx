@@ -1,11 +1,16 @@
+import { Link } from 'react-router-dom'
+import { FaArrowRight } from 'react-icons/fa'
 import './Project.css'
 import ProjectCard from './ProjectCard.jsx'
 import projects from '../data/Project.js'
 import useOnScreen from '../Hooks/scroll_effect.js'
 import ScrollStack, { ScrollStackItem } from '../components/ScrollStack.jsx'
 
+const FEATURED_COUNT = 4
+
 function Projects() {
   const [ref, isVisible] = useOnScreen()
+  const featuredProjects = projects.slice(0, FEATURED_COUNT)
 
   return (
     <section
@@ -26,7 +31,7 @@ function Projects() {
         smoothScroll={false}
         useWindowScroll
       >
-        {projects.map((project) => (
+        {featuredProjects.map((project) => (
           <ScrollStackItem key={project.id} itemClassName="projects-stack-card">
             <ProjectCard
               id={project.id}
@@ -35,10 +40,16 @@ function Projects() {
               title={project.title}
               description={project.description}
               tech={project.tech}
+              liveLink={project.liveLink}
             />
           </ScrollStackItem>
         ))}
       </ScrollStack>
+      <div className="projects-view-all">
+        <Link to="/projects" className="projects-view-all-btn">
+          View All Projects <FaArrowRight aria-hidden="true" />
+        </Link>
+      </div>
     </section>
   )
 }
